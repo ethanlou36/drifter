@@ -25,7 +25,7 @@ For a cleaner checkerboard fit, use:
 python3 toy_drifting_2d.py --dataset checkerboard --steps 4000 --temp 0.07 --outdir outputs
 ```
 
-## Wacky Datasets
+## Datasets
 
 Try any of these with `--dataset`:
 
